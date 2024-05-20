@@ -7,6 +7,3 @@ Esse é um repositório destinado a arquivar trabalhos e conteúdos estudados no
 * Administração de sistemas
 * Introdução a arquitetura de computadores
 
-
-&copy; 2023
-
