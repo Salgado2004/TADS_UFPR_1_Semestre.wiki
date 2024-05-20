@@ -1,0 +1,1 @@
+> &copy; 2023 Leonardo Salgado UFPR
